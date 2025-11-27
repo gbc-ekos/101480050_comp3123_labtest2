@@ -1,0 +1,212 @@
+{
+  "cod": "200",
+  "message": 0,
+  "cnt": 5,
+  "list": [
+    {
+      "dt": 1764277200,
+      "main": {
+        "temp": 2.04,
+        "feels_like": -3.63,
+        "temp_min": 2.04,
+        "temp_max": 2.47,
+        "pressure": 1007,
+        "sea_level": 1007,
+        "grnd_level": 994,
+        "humidity": 77,
+        "temp_kf": -0.43
+      },
+      "weather": [
+        {
+          "id": 500,
+          "main": "Rain",
+          "description": "light rain",
+          "icon": "10d"
+        }
+      ],
+      "clouds": {
+        "all": 98
+      },
+      "wind": {
+        "speed": 7.88,
+        "deg": 262,
+        "gust": 14.81
+      },
+      "visibility": 10000,
+      "pop": 1,
+      "rain": {
+        "3h": 0.76
+      },
+      "sys": {
+        "pod": "d"
+      },
+      "dt_txt": "2025-11-27 21:00:00"
+    },
+    {
+      "dt": 1764288000,
+      "main": {
+        "temp": 1.71,
+        "feels_like": -4.13,
+        "temp_min": 1.65,
+        "temp_max": 1.71,
+        "pressure": 1008,
+        "sea_level": 1008,
+        "grnd_level": 995,
+        "humidity": 73,
+        "temp_kf": 0.06
+      },
+      "weather": [
+        {
+          "id": 500,
+          "main": "Rain",
+          "description": "light rain",
+          "icon": "10n"
+        }
+      ],
+      "clouds": {
+        "all": 98
+      },
+      "wind": {
+        "speed": 8.07,
+        "deg": 264,
+        "gust": 13.99
+      },
+      "visibility": 10000,
+      "pop": 1,
+      "rain": {
+        "3h": 0.23
+      },
+      "sys": {
+        "pod": "n"
+      },
+      "dt_txt": "2025-11-28 00:00:00"
+    },
+    {
+      "dt": 1764298800,
+      "main": {
+        "temp": 1.23,
+        "feels_like": -4.46,
+        "temp_min": 1.23,
+        "temp_max": 1.23,
+        "pressure": 1008,
+        "sea_level": 1008,
+        "grnd_level": 994,
+        "humidity": 72,
+        "temp_kf": 0
+      },
+      "weather": [
+        {
+          "id": 600,
+          "main": "Snow",
+          "description": "light snow",
+          "icon": "13n"
+        }
+      ],
+      "clouds": {
+        "all": 100
+      },
+      "wind": {
+        "speed": 7.3,
+        "deg": 271,
+        "gust": 13.54
+      },
+      "visibility": 10000,
+      "pop": 0.26,
+      "snow": {
+        "3h": 0.17
+      },
+      "sys": {
+        "pod": "n"
+      },
+      "dt_txt": "2025-11-28 03:00:00"
+    },
+    {
+      "dt": 1764309600,
+      "main": {
+        "temp": 0.66,
+        "feels_like": -4.51,
+        "temp_min": 0.66,
+        "temp_max": 0.66,
+        "pressure": 1008,
+        "sea_level": 1008,
+        "grnd_level": 994,
+        "humidity": 74,
+        "temp_kf": 0
+      },
+      "weather": [
+        {
+          "id": 600,
+          "main": "Snow",
+          "description": "light snow",
+          "icon": "13n"
+        }
+      ],
+      "clouds": {
+        "all": 100
+      },
+      "wind": {
+        "speed": 5.8,
+        "deg": 279,
+        "gust": 13.48
+      },
+      "visibility": 10000,
+      "pop": 0.21,
+      "snow": {
+        "3h": 0.13
+      },
+      "sys": {
+        "pod": "n"
+      },
+      "dt_txt": "2025-11-28 06:00:00"
+    },
+    {
+      "dt": 1764320400,
+      "main": {
+        "temp": 0.58,
+        "feels_like": -4.77,
+        "temp_min": 0.58,
+        "temp_max": 0.58,
+        "pressure": 1008,
+        "sea_level": 1008,
+        "grnd_level": 995,
+        "humidity": 70,
+        "temp_kf": 0
+      },
+      "weather": [
+        {
+          "id": 804,
+          "main": "Clouds",
+          "description": "overcast clouds",
+          "icon": "04n"
+        }
+      ],
+      "clouds": {
+        "all": 100
+      },
+      "wind": {
+        "speed": 6.12,
+        "deg": 286,
+        "gust": 14.51
+      },
+      "visibility": 10000,
+      "pop": 0,
+      "sys": {
+        "pod": "n"
+      },
+      "dt_txt": "2025-11-28 09:00:00"
+    }
+  ],
+  "city": {
+    "id": 6167863,
+    "name": "Downtown Toronto",
+    "coord": {
+      "lat": 43.6535,
+      "lon": -79.3839
+    },
+    "country": "CA",
+    "population": 0,
+    "timezone": -18000,
+    "sunrise": 1764246422,
+    "sunset": 1764279833
+  }
+}
